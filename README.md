@@ -4,6 +4,7 @@ An AI pipeline that reads the Play Store reviews kirana shop owners write about 
 Hinglish), ranks what to fix first, maps complaints onto the retailer's ordering journey, and turns the top problem
 into a PRD with user stories, acceptance criteria, a RICE backlog and wireframes.
 
+**Live dashboard:** https://kirana-voice.streamlit.app/ (9 tabs, incl. ordering journey and "Ask the reviews")  
 **PRD:** [Order Help: let a kirana owner fix a bad order in 2 minutes](docs/PRD_Fairdeal_Order_Help.md) ·
 **Backlog:** [docs/backlog.csv](docs/backlog.csv) · **Market-visit guide:** [docs/market_visit_guide.md](docs/market_visit_guide.md)
 
