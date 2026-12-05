@@ -1,0 +1,12 @@
+topic,stage,Fairdeal_praise_pct,Fairdeal_complaint_pct,Fairdeal_net,udaan_praise_pct,udaan_complaint_pct,udaan_net
+app_experience,2. Browse & order,0.076,0.011,74,0.028,0.151,-69
+availability,2. Browse & order,0.087,0.034,44,0.03,0.095,-52
+delivery,4. Receive,0.319,0.046,75,0.072,0.078,-4
+offers,2. Browse & order,0.019,0.004,67,0.005,0.008,-18
+order_accuracy,4. Receive,0.0,0.015,-100,0.021,0.075,-57
+overall,-,0.536,0.061,80,0.26,0.136,31
+payments_credit,3. Pay,0.0,0.004,-100,0.005,0.026,-69
+pricing,2. Browse & order,0.194,0.027,76,0.063,0.047,15
+returns_refunds,5. After-sales,0.0,0.019,-100,0.002,0.055,-92
+serviceability,1. Onboard,0.004,0.011,-50,0.0,0.09,-100
+support_sales,5. After-sales,0.008,0.042,-69,0.01,0.101,-82

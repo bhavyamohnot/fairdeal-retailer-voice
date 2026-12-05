@@ -1,0 +1,8 @@
+{
+ "checked": 30,
+ "translation_ok": "10/10",
+ "overall_ok": "30/30",
+ "topic_ok_v1": "26/30",
+ "topic_ok_v2": "29/30",
+ "summary_md": "30 random tagged reviews were checked by hand against the original text (10 written in Hindi, Hinglish or Marathi,\n10 Fairdeal, 10 udaan):\n\n| Check | Result |\n|---|---|\n| English translation correct (10 non-English reviews, incl. Marathi) | **10 / 10** |\n| Overall sentiment correct | **30 / 30** (incl. a 5★ review that said \"very bad experience\": the text is trusted over the stars) |\n| Topics correct, first run | 26 / 30 |\n| Topics correct, after fixing the definition | **29 / 30** |\n\n**What the spot-check caught:** a vague \"good service\" / \"very nice service\" was being filed under *Support & sales team*.\nSince support is one of Fairdeal's top problems, that mattered: the definition was tightened (\"only when the review names\ncustomer care, calls, complaints or the sales rep\") and the 252 affected reviews were re-tagged. The one remaining\ndisagreement (\"company has shut down\") is genuinely ambiguous."
+}

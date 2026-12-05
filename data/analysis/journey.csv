@@ -1,0 +1,11 @@
+app,stage,complaints,complaint_pct,praise,high_severity,top_complaint,top_praise
+Fairdeal,1. Onboard,3,0.011,1,3,"""location is not available"" (1 likes)","""excellent service in west delhi"" (0 likes)"
+Fairdeal,2. Browse & order,17,0.065,88,11,"""They never have any stock"" (2 likes)","""pricing"" (7 likes)"
+Fairdeal,3. Pay,1,0.004,0,1,"""not even able to cancel order for prepaid payment. Stuck with money and order"" (4 likes)",
+Fairdeal,4. Receive,16,0.061,84,10,"""delivery not coming on time"" (12 likes)","""delivery"" (7 likes)"
+Fairdeal,5. After-sales,14,0.053,2,11,"""customer care not responding to the call"" (12 likes)","""good response to buyer feedback"" (0 likes)"
+udaan,1. Onboard,151,0.09,0,135,"""now not available in Ranchi. why have you stopped delivery in Ranchi?"" (13 likes)",
+udaan,2. Browse & order,469,0.281,186,256,"""The mobile app is useless. It just doesn't work."" (158 likes)","""every single item also gives discounts and schemes"" (26 likes)"
+udaan,3. Pay,44,0.026,8,24,"""not giving credit facility"" (26 likes)","""udaan was very good earlier... also used to give credit"" (11 likes)"
+udaan,4. Receive,237,0.142,144,173,"""Received Empty Box Pack"" (22 likes)","""nice quality"" (13 likes)"
+udaan,5. After-sales,226,0.135,21,175,"""ground staff is very dishonest"" (229 likes)","""easy return of expired products"" (9 likes)"
