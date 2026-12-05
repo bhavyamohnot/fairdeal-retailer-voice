@@ -5,7 +5,7 @@ Hinglish), ranks what to fix first, maps complaints onto the retailer's ordering
 into a PRD with user stories, acceptance criteria, a RICE backlog and wireframes.
 
 **Live dashboard:** https://kirana-voice.streamlit.app/ (9 tabs, incl. ordering journey and "Ask the reviews")  
-**PRD:** [Order Help: let a kirana owner fix a bad order in 2 minutes](docs/PRD_Fairdeal_Order_Help.md) ·
+**PRD:** [Order Help: let a kirana owner fix a bad order in 2 minutes](https://spectacled-toad-d7b.notion.site/PRD_Fairdeal_Order_Help-42d17bc3a83780c6bf08c7b73ae5a39a) (Notion; [Markdown](docs/PRD_Fairdeal_Order_Help.md)) ·
 **Backlog:** [docs/backlog.csv](docs/backlog.csv) · **Market-visit guide:** [docs/market_visit_guide.md](docs/market_visit_guide.md)
 
 > Independent case study from public Google Play reviews. Not affiliated with Fairdeal.Market or udaan.
